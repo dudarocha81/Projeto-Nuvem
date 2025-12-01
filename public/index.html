@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chat — Projeto Nuvem</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1>Chat em Tempo Real</h1>
+      <p class="sub">Hospedado no Render — PaaS</p>
+    </header>
+
+    <section class="chat-box">
+      <ul id="messages" class="messages"></ul>
+    </section>
+
+    <form id="form" class="composer" onsubmit="event.preventDefault(); send();">
+      <input id="name" class="input name" placeholder="Seu nome (opcional)" maxlength="30" />
+      <input id="text" class="input text" placeholder="Escreva algo..." autocomplete="off" />
+      <button id="sendBtn" class="btn">Enviar</button>
+    </form>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
